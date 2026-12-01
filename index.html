@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>whatifea · WhatIF Post Desk</title>
+<meta name="description" content="whatifea makes short animated what-if videos. WhatIF Post Desk is the small desktop tool we use to publish them to TikTok and YouTube.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="index.html"><img src="icon.png" alt="">whatifea<span>?</span></a>
+  <nav><a href="index.html" aria-current="page">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker">Simulation · What if</p>
+    <h1>Short animated <span class="q">what-if</span> videos.</h1>
+    <p class="lede">whatifea is a small creator studio. Every episode takes one strange question (what if the sun never rose? what if every lie came true?) and plays it out as a 2D animated short.</p>
+    <img class="banner" src="banner.png" alt="whatifea banner: a night-time tower whose lit windows form a question mark">
+    <p>Watch on TikTok at <a href="https://www.tiktok.com/@whatifea">@whatifea</a>.</p>
+  </section>
+
+  <h2>WhatIF Post Desk</h2>
+  <p>WhatIF Post Desk is the desktop tool we built to publish our own finished episodes. It runs on the creator's own computer. It is not a public service, and it does not post for anyone else.</p>
+
+  <div class="card">
+    <h3>How it works with TikTok</h3>
+    <ol class="steps">
+      <li><strong>Sign in with TikTok.</strong> The creator connects their account through TikTok Login Kit and approves the permissions on TikTok's own page.</li>
+      <li><strong>See who you're posting as.</strong> The Post Desk shows the connected TikTok account's name and avatar before every post.</li>
+      <li><strong>Pick the video and write the caption.</strong> The creator picks one of their own finished episodes and edits the title and caption.</li>
+      <li><strong>Choose who can see it.</strong> The creator picks the privacy level from the options TikTok offers for their account. Nothing is chosen for them.</li>
+      <li><strong>Agree and post.</strong> The creator ticks the consent box for TikTok's Music Usage Confirmation and clicks Post. The video goes to TikTok through the Content Posting API.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>Permissions we ask TikTok for</h3>
+    <div class="table-scroll"><table>
+      <tr><th>Scope</th><th>Why</th></tr>
+      <tr><td><code>user.info.basic</code></td><td>Show which account is connected (name and avatar).</td></tr>
+      <tr><td><code>video.upload</code></td><td>Send a video to the creator's TikTok inbox as a draft.</td></tr>
+      <tr><td><code>video.publish</code></td><td>Post a video straight to the creator's profile once they click Post.</td></tr>
+    </table></div>
+  </div>
+
+  <p>The Post Desk also uploads the same episode to our YouTube channel through the YouTube Data API. Read our <a href="privacy.html">Privacy Policy</a> to see exactly what data the tool touches. Spoiler: it stays on the creator's computer.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about whatifea or the Post Desk: <a href="mailto:eaaicontentagency@gmail.com">eaaicontentagency@gmail.com</a></p>
+</main>
+
+<footer><div class="wrap">
+  <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a>
+  <p>© 2026 whatifea. Not affiliated with or endorsed by TikTok or YouTube.</p>
+</div></footer>
+</body>
+</html>
